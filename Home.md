@@ -18,6 +18,12 @@ App creation
 - [x] `rails g scaffold Location name:string xcoordinate:float ycoordinate:float`
 - [x] `rails g scaffold Pets name:string description:text pet_categories:references location:references`
 - [x] `rails g scaffold User name:string 
+- [x] haml converter
+
+Layout
+
+- [ ] menu layout
+- [ ] include in `views/layout/application`
 
 Users
 
