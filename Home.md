@@ -1,0 +1,27 @@
+Welcome to the pet_shop wiki!
+
+Pre - Steps
+
+- [x] Gemfile setup
+- [x] .env file setup user/pass
+- [x] Postgres setup, user/pass env vars in `database.yaml`
+- [x] .gitignore echo `.gitignore >> .env`
+- [x] install simple_form config with generator
+- [x] rails db:migrate
+
+App creation
+
+- [x] `rails g scaffold PetCategories name:string description:text`
+  - [ ] `rails g scaffold LocationTypes name:string description:text`
+  - [ ] add column to location table, to reference `belongs_to`
+  - [ ] add `belongs_to` to model of location
+- [x] `rails g scaffold Location name:string xcoordinate:float ycoordinate:float`
+- [x] `rails g scaffold Pets name:string description:text pet_categories:references location:references`
+- [x] `rails g scaffold User name:string 
+
+Users
+
+- User is the in devise login stuff.  
+  - Later, buyer is self referencing table which owns an order
+    - Cart is one to one with Buyer/User?
+
