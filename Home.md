@@ -25,7 +25,7 @@ Layout
 - [ ] menu layout
 - [ ] include in `views/layout/application`
 - [x] remove delete options from pets, pet locations, pet types
-- [ ] add site wide title to pages
+- [x] add site wide title to pages
 - [ ] bootstrap theme?
 
 Users
