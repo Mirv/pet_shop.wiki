@@ -22,6 +22,14 @@ App creation
 - [x] remove delete actions from pets/pet_categories/locations controllers
 - [x] tweak default route to pets
 
+Security / Identity
+
+- [x] install devise in gem file
+- [x] `rails generate devise:install`
+- [x] ` config.action_mailer.default_url_options = { host: 'localhost', port: 3000 } `
+- [x] `rails generate devise User`
+- [ ] install pundit in gem file
+
 Layout
 
 - [ ] menu layout
