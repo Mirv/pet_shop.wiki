@@ -19,6 +19,7 @@ App creation
 - [x] `rails g scaffold Pets name:string description:text pet_categories:references location:references`
 - [x] `rails g scaffold User name:string 
 - [x] haml converter
+- [x] remove delete actions from pets/pet_categories/locations controllers
 
 Layout
 
