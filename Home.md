@@ -12,9 +12,9 @@ Pre - Steps
 App creation
 
 - [x] `rails g scaffold PetCategories name:string description:text`
-  - [ ] `rails g scaffold LocationTypes name:string description:text`
-  - [ ] add column to location table, to reference `belongs_to`
-  - [ ] add `belongs_to` to model of location
+  - [x] `rails g scaffold LocationTypes name:string description:text`
+  - [x] add column to location table, to reference `belongs_to`
+  - [x] add `belongs_to` to model of location
 - [x] `rails g scaffold Location name:string xcoordinate:float ycoordinate:float`
 - [x] `rails g scaffold Pets name:string description:text pet_categories:references location:references`
 - [x] `rails g scaffold User name:string 
