@@ -28,7 +28,16 @@ Security / Identity
 - [x] `rails generate devise:install`
 - [x] ` config.action_mailer.default_url_options = { host: 'localhost', port: 3000 } `
 - [x] `rails generate devise User`
-- [ ] install pundit in gem file
+- [x] install pundit in gem file
+- [x] run pundit generator
+- [x] setup up private method for admin/mod/record owner
+- [x] apply must be current user to new method
+- [x] add column for user_id to pet for ownership
+- [ ] we are not allowing categories to be remove
+- [x] apply adminModRecord to new & create or just create?
+- [ ] scope for showing only visible & available pets
+- [ ] page page/view for history of all unvailable versus sold pets 
+
 
 Layout
 
