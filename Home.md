@@ -37,6 +37,7 @@ Security / Identity
 - [x] apply adminModRecord to new & create or just create?
 - [ ] scope for showing only visible & available pets
 - [ ] page page/view for history of all unvailable versus sold pets 
+- [x] default landing page set to avoid looping errors when rebroadcasting error after rescue
 
 
 Layout
